@@ -1,4 +1,4 @@
-Breaking the Mold: How to Follow Your Dreams When Everyone Around You Prefers to Play It Safe
+# Breaking the Mold: How to Follow Your Dreams When Everyone Around You Prefers to Play It Safe
 
 Imagine growing up in a family where holidays are always spent at home, weekends follow the same old routine, and traveling abroad is something "other people" do. Years later, the idea of exploring the world might fill you with excitement but also leave you feeling strangely uncomfortable. Stepping outside the lifestyle you've always known isn't easy, especially when everyone around you seems perfectly happy with the way things are.
 
